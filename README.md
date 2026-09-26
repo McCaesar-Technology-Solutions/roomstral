@@ -2,6 +2,14 @@
 
 Marketing site for **Roomstral** — property management software for hospitality operators.
 
+## Live
+
+| Surface | URL |
+|---------|-----|
+| Marketing | https://roomstral.vercel.app |
+| Interactive demo | https://roomstral-demo.vercel.app |
+| GitHub | https://github.com/McCaesar-Technology-Solutions/roomstral |
+
 ## Pages
 
 - `/` — Landing
