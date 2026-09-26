@@ -66,7 +66,7 @@ export default function FeaturesPage() {
         {features.map((f) => (
           <li
             key={f.title}
-            className="rounded-3xl bg-white p-7 shadow-[0_12px_40px_rgba(10,10,10,0.06)]"
+            className="rounded-2xl bg-white p-7 shadow-[0_16px_40px_rgba(7,87,91,0.12)]"
           >
             <h2 className="font-[family-name:var(--font-display)] text-xl font-bold text-ink">
               {f.title}
@@ -84,7 +84,7 @@ export default function FeaturesPage() {
           In the interactive demo you can sign in as any of these personas and walk their screens
           with sample data.
         </p>
-        <ul className="mt-10 divide-y divide-line rounded-3xl bg-white shadow-[0_12px_40px_rgba(10,10,10,0.06)]">
+        <ul className="mt-10 divide-y divide-line rounded-2xl bg-white shadow-[0_16px_40px_rgba(7,87,91,0.12)]">
           {roles.map((r) => (
             <li
               key={r.role}

@@ -39,7 +39,7 @@ export function SiteHeader() {
 
         <button
           type="button"
-          className="focus-ring rounded-lg p-2 text-ink md:hidden"
+          className="focus-ring rounded-2xl p-2 text-ink md:hidden"
           aria-expanded={open}
           aria-controls="mobile-nav"
           aria-label={open ? 'Close menu' : 'Open menu'}

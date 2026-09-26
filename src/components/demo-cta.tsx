@@ -21,11 +21,11 @@ export function DemoCta({
   label?: string
 }) {
   const base =
-    'focus-ring inline-flex items-center justify-center gap-2 rounded-xl px-5 py-3 text-sm font-semibold tracking-wide transition duration-200'
+    'focus-ring inline-flex items-center justify-center gap-2 rounded-2xl px-5 py-3 text-sm font-semibold tracking-wide transition duration-200 active:translate-y-px'
 
   const styles =
     variant === 'primary'
-      ? 'bg-brand text-white shadow-[0_10px_28px_rgba(7,87,91,0.28)] hover:bg-brand-deep hover:-translate-y-0.5'
+      ? 'bg-brand text-white shadow-[0_10px_28px_rgba(7,87,91,0.22)] hover:bg-brand-deep'
       : variant === 'dark'
         ? 'bg-ink text-white hover:bg-ink/90'
         : 'bg-white/10 text-white ring-1 ring-white/25 hover:bg-white/15'

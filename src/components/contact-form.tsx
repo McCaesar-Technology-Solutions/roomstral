@@ -25,7 +25,7 @@ export function ContactForm() {
 
   if (sent) {
     return (
-      <div className="rounded-[2rem] bg-brand-mist p-8 sm:p-10">
+      <div className="rounded-2xl bg-brand-mist p-8 sm:p-10">
         <h2 className="font-[family-name:var(--font-display)] text-2xl font-bold text-brand-deep">
           Your mail client should open next
         </h2>
@@ -43,7 +43,7 @@ export function ContactForm() {
   return (
     <form
       onSubmit={onSubmit}
-      className="rounded-[2rem] bg-white p-8 shadow-[0_16px_50px_rgba(18,23,31,0.08)] sm:p-10"
+      className="rounded-2xl bg-white p-8 shadow-[0_16px_40px_rgba(7,87,91,0.12)] sm:p-10"
     >
       <div className="grid gap-5">
         <Field label="Name" name="name" required autoComplete="name" />
@@ -62,7 +62,7 @@ export function ContactForm() {
       </div>
       <button
         type="submit"
-          className="focus-ring mt-8 inline-flex w-full items-center justify-center rounded-xl bg-brand px-5 py-3.5 text-sm font-semibold text-white transition hover:bg-brand-deep sm:w-auto"
+          className="focus-ring mt-8 inline-flex w-full items-center justify-center rounded-2xl bg-brand px-5 py-3.5 text-sm font-semibold text-white shadow-[0_10px_28px_rgba(7,87,91,0.22)] transition hover:bg-brand-deep active:translate-y-px sm:w-auto"
       >
         Send message
       </button>
