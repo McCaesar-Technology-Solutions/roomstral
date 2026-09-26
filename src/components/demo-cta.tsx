@@ -1,6 +1,16 @@
 import Link from 'next/link'
 import { site } from '@/lib/site'
 
+function demoEntryUrl() {
+  try {
+    const url = new URL(site.demoUrl)
+    url.searchParams.set('fresh', '1')
+    return url.toString()
+  } catch {
+    return 'https://roomstral-demo.vercel.app/?fresh=1'
+  }
+}
+
 export function DemoCta({
   className = '',
   variant = 'primary',
@@ -22,7 +32,7 @@ export function DemoCta({
 
   return (
     <a
-      href={site.demoUrl}
+      href={demoEntryUrl()}
       className={`${base} ${styles} ${className}`.trim()}
       rel="noopener noreferrer"
     >
@@ -31,6 +41,22 @@ export function DemoCta({
         →
       </span>
     </a>
+  )
+}
+
+export function TextLink({
+  href,
+  children,
+  className = '',
+}: {
+  href: string
+  children: React.ReactNode
+  className?: string
+}) {
+  return (
+    <Link href={href} className={`focus-ring ${className}`.trim()}>
+      {children}
+    </Link>
   )
 }
 
