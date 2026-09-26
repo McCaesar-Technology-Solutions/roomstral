@@ -1,0 +1,32 @@
+import Image from 'next/image'
+import Link from 'next/link'
+import { site } from '@/lib/site'
+
+export function BrandMark({
+  href = '/',
+  className = '',
+  priority = false,
+}: {
+  href?: string | null
+  className?: string
+  priority?: boolean
+}) {
+  const img = (
+    <Image
+      src={site.logoSrc}
+      alt={site.name}
+      width={200}
+      height={71}
+      priority={priority}
+      className={`h-9 w-auto sm:h-10 ${className}`.trim()}
+    />
+  )
+
+  if (!href) return img
+
+  return (
+    <Link href={href} className="focus-ring inline-flex items-center">
+      {img}
+    </Link>
+  )
+}

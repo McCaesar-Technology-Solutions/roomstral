@@ -1,15 +1,15 @@
 @import "tailwindcss";
 
 :root {
-  --ink: #12171f;
-  --ink-soft: #3a4452;
-  --chalk: #eef1f4;
-  --paper: #f7f8fa;
-  --line: #d5dbe3;
-  --teal: #1b6b5a;
-  --teal-deep: #134d41;
-  --teal-mist: #d8eee7;
-  --sand: #c4a574;
+  /* From roomtral logo — teal slate */
+  --brand: #205058;
+  --brand-deep: #163a40;
+  --brand-mist: #d9ecee;
+  --ink: #0a0a0a;
+  --ink-soft: #3d4548;
+  --chalk: #f2f4f4;
+  --paper: #f9f9f9;
+  --line: #d8dedf;
   --white: #ffffff;
   --background: var(--paper);
   --foreground: var(--ink);
@@ -18,17 +18,17 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-brand: var(--brand);
+  --color-brand-deep: var(--brand-deep);
+  --color-brand-mist: var(--brand-mist);
   --color-ink: var(--ink);
   --color-ink-soft: var(--ink-soft);
   --color-chalk: var(--chalk);
   --color-paper: var(--paper);
   --color-line: var(--line);
-  --color-teal: var(--teal);
-  --color-teal-deep: var(--teal-deep);
-  --color-teal-mist: var(--teal-mist);
-  --color-sand: var(--sand);
   --font-sans: var(--font-body);
   --font-display: var(--font-display);
+  --font-brand: var(--font-brand);
 }
 
 * {
@@ -48,7 +48,7 @@ body {
 }
 
 ::selection {
-  background: var(--teal-mist);
+  background: var(--brand-mist);
   color: var(--ink);
 }
 
@@ -97,6 +97,6 @@ a {
 }
 
 .focus-ring:focus-visible {
-  outline: 2px solid var(--teal);
+  outline: 2px solid var(--brand);
   outline-offset: 3px;
 }

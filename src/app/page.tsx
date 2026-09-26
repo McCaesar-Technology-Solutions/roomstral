@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { BrandMark } from '@/components/brand-mark'
 import { DemoCta } from '@/components/demo-cta'
 import { site } from '@/lib/site'
 
@@ -26,7 +27,7 @@ const pillars = [
   {
     label: 'Money',
     title: 'Bills that match what was actually collected',
-    body: 'Stay invoices, partial payments, and outstanding balances live in one ledger — ready for owner review and Ghana tax reporting.',
+    body: 'Stay invoices, partial payments, and outstanding balances live in one ledger — ready for owner review and reporting.',
   },
   {
     label: 'People',
@@ -38,23 +39,25 @@ const pillars = [
 export default function HomePage() {
   return (
     <>
-      {/* Hero — brand first, one composition */}
       <section className="relative overflow-hidden border-b border-line">
         <div className="floor-grid pointer-events-none absolute inset-0 opacity-70" aria-hidden />
         <div className="relative mx-auto grid max-w-6xl gap-12 px-5 pb-20 pt-16 sm:px-8 sm:pb-28 sm:pt-24 lg:grid-cols-[1.15fr_0.85fr] lg:items-end">
           <div>
-            <p className="reveal text-sm font-semibold uppercase tracking-[0.22em] text-teal">
-              {site.name}
+            <div className="reveal">
+              <BrandMark href={null} className="!h-12 sm:!h-14" priority />
+            </div>
+            <p className="reveal reveal-delay-1 mt-6 text-base font-medium text-ink-soft sm:text-lg">
+              {site.tagline}
             </p>
-            <h1 className="reveal reveal-delay-1 mt-5 max-w-xl font-[family-name:var(--font-display)] text-[2.65rem] font-semibold leading-[1.08] tracking-tight text-ink sm:text-6xl">
+            <h1 className="reveal reveal-delay-2 mt-5 max-w-xl font-[family-name:var(--font-display)] text-[2.65rem] font-extrabold leading-[1.08] tracking-tight text-ink sm:text-6xl">
               Run the property.
-              <span className="block text-ink-soft">Not the spreadsheet.</span>
+              <span className="block text-brand">Not the spreadsheet.</span>
             </h1>
-            <p className="reveal reveal-delay-2 mt-6 max-w-md text-base text-ink-soft sm:text-lg">
-              {site.tagline}. Built for hospitality teams who need the desk, the money, and the staff
-              in one calm system.
+            <p className="reveal reveal-delay-3 mt-6 max-w-md text-base text-ink-soft sm:text-lg">
+              Built for hospitality teams who need the desk, the money, and the staff in one calm
+              system.
             </p>
-            <div className="reveal reveal-delay-3 mt-9 flex flex-wrap items-center gap-3">
+            <div className="reveal reveal-delay-4 mt-9 flex flex-wrap items-center gap-3">
               <DemoCta />
               <Link
                 href="/features"
@@ -67,7 +70,7 @@ export default function HomePage() {
 
           <div className="reveal reveal-delay-4 relative mx-auto w-full max-w-md lg:mx-0 lg:justify-self-end">
             <div
-              className="aspect-[4/5] overflow-hidden rounded-[1.75rem] bg-ink shadow-[0_30px_80px_rgba(18,23,31,0.28)]"
+              className="aspect-[4/5] overflow-hidden rounded-[1.75rem] bg-brand shadow-[0_30px_80px_rgba(32,80,88,0.35)]"
               aria-hidden
             >
               <div className="flex h-full flex-col justify-between p-6 text-white sm:p-8">
@@ -76,7 +79,7 @@ export default function HomePage() {
                   <span>Main house</span>
                 </div>
                 <div>
-                  <p className="font-[family-name:var(--font-display)] text-4xl font-semibold tracking-tight sm:text-5xl">
+                  <p className="font-[family-name:var(--font-display)] text-4xl font-extrabold tracking-tight sm:text-5xl">
                     8 arrivals
                   </p>
                   <p className="mt-2 text-sm text-white/60">3 check-outs · 2 rooms cleaning</p>
@@ -99,23 +102,25 @@ export default function HomePage() {
                 </div>
               </div>
             </div>
-            <div className="absolute -bottom-4 -left-3 rounded-2xl bg-teal-mist px-4 py-3 text-sm font-medium text-teal-deep shadow-lg ring-1 ring-teal/15 sm:-left-6">
+            <div className="absolute -bottom-4 -left-3 rounded-2xl bg-brand-mist px-4 py-3 text-sm font-medium text-brand-deep shadow-lg ring-1 ring-brand/15 sm:-left-6">
               Sample demo data — not a live hotel
             </div>
           </div>
         </div>
       </section>
 
-      {/* Problem */}
       <section className="mx-auto max-w-6xl px-5 py-20 sm:px-8 sm:py-28">
-        <p className="text-xs font-semibold uppercase tracking-[0.18em] text-teal">The problem</p>
-        <h2 className="mt-3 max-w-2xl font-[family-name:var(--font-display)] text-3xl font-semibold tracking-tight text-ink sm:text-4xl">
+        <p className="text-xs font-semibold uppercase tracking-[0.18em] text-brand">The problem</p>
+        <h2 className="mt-3 max-w-2xl font-[family-name:var(--font-display)] text-3xl font-extrabold tracking-tight text-ink sm:text-4xl">
           Properties grow. The tools around them usually do not.
         </h2>
         <ul className="mt-12 grid gap-6 md:grid-cols-3">
           {pains.map((item) => (
-            <li key={item.title} className="rounded-3xl bg-white p-6 shadow-[0_12px_40px_rgba(18,23,31,0.06)]">
-              <h3 className="font-[family-name:var(--font-display)] text-xl font-semibold text-ink">
+            <li
+              key={item.title}
+              className="rounded-3xl bg-white p-6 shadow-[0_12px_40px_rgba(10,10,10,0.06)]"
+            >
+              <h3 className="font-[family-name:var(--font-display)] text-xl font-bold text-ink">
                 {item.title}
               </h3>
               <p className="mt-3 text-sm leading-relaxed text-ink-soft">{item.body}</p>
@@ -124,11 +129,12 @@ export default function HomePage() {
         </ul>
       </section>
 
-      {/* Solution pillars */}
       <section className="border-y border-line bg-chalk/60">
         <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8 sm:py-28">
-          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-teal">What Roomstral does</p>
-          <h2 className="mt-3 max-w-2xl font-[family-name:var(--font-display)] text-3xl font-semibold tracking-tight sm:text-4xl">
+          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-brand">
+            What {site.name} does
+          </p>
+          <h2 className="mt-3 max-w-2xl font-[family-name:var(--font-display)] text-3xl font-extrabold tracking-tight sm:text-4xl">
             One system for the people who actually run the house.
           </h2>
           <div className="mt-14 space-y-0">
@@ -139,9 +145,11 @@ export default function HomePage() {
                   i < pillars.length - 1 ? 'border-b' : ''
                 }`}
               >
-                <p className="text-sm font-semibold uppercase tracking-[0.16em] text-sand">{item.label}</p>
+                <p className="text-sm font-semibold uppercase tracking-[0.16em] text-brand">
+                  {item.label}
+                </p>
                 <div>
-                  <h3 className="font-[family-name:var(--font-display)] text-2xl font-semibold tracking-tight">
+                  <h3 className="font-[family-name:var(--font-display)] text-2xl font-bold tracking-tight">
                     {item.title}
                   </h3>
                   <p className="mt-3 max-w-2xl text-ink-soft">{item.body}</p>
@@ -150,21 +158,25 @@ export default function HomePage() {
             ))}
           </div>
           <div className="mt-10">
-            <Link href="/features" className="focus-ring text-sm font-semibold text-teal hover:text-teal-deep">
+            <Link
+              href="/features"
+              className="focus-ring text-sm font-semibold text-brand hover:text-brand-deep"
+            >
               Explore all features →
             </Link>
           </div>
         </div>
       </section>
 
-      {/* Demo invite */}
       <section className="mx-auto max-w-6xl px-5 py-20 sm:px-8 sm:py-28">
-        <div className="overflow-hidden rounded-[2rem] bg-ink px-8 py-12 text-white sm:px-14 sm:py-16">
-          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-white/45">Interactive demo</p>
-          <h2 className="mt-4 max-w-xl font-[family-name:var(--font-display)] text-3xl font-semibold tracking-tight sm:text-4xl">
+        <div className="overflow-hidden rounded-[2rem] bg-brand px-8 py-12 text-white sm:px-14 sm:py-16">
+          <p className="text-xs font-semibold uppercase tracking-[0.18em] text-white/45">
+            Interactive demo
+          </p>
+          <h2 className="mt-4 max-w-xl font-[family-name:var(--font-display)] text-3xl font-extrabold tracking-tight sm:text-4xl">
             Walk the product as every role on the property.
           </h2>
-          <p className="mt-4 max-w-lg text-white/65">
+          <p className="mt-4 max-w-lg text-white/70">
             Open the demo, pick Owner, Manager, Receptionist, Technician, or Guest, and click through
             real screens filled with sample data. Nothing is saved. Nothing touches a live hotel.
           </p>

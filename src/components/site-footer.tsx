@@ -1,16 +1,17 @@
 import Link from 'next/link'
+import { BrandMark } from '@/components/brand-mark'
 import { DemoCta } from '@/components/demo-cta'
 import { nav, site } from '@/lib/site'
 
 export function SiteFooter() {
   return (
-    <footer className="mt-auto border-t border-line bg-ink text-white">
+    <footer className="mt-auto border-t border-line bg-brand text-white">
       <div className="mx-auto grid max-w-6xl gap-10 px-5 py-14 sm:px-8 md:grid-cols-[1.4fr_1fr_1fr]">
         <div>
-          <p className="font-[family-name:var(--font-display)] text-2xl font-semibold tracking-tight">
-            {site.name}
-          </p>
-          <p className="mt-3 max-w-sm text-sm leading-relaxed text-white/65">{site.tagline}</p>
+          <div className="inline-block rounded-xl bg-white px-3 py-2">
+            <BrandMark href={null} className="!h-8" />
+          </div>
+          <p className="mt-4 max-w-sm text-sm leading-relaxed text-white/75">{site.tagline}</p>
           <div className="mt-6">
             <DemoCta variant="ghost" />
           </div>

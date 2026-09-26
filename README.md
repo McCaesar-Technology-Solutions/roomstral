@@ -1,6 +1,8 @@
-# Roomstral
+# roomtral
 
-Marketing site for **Roomstral** — property management software for hospitality operators.
+Marketing site for **roomtral** — property management software for hospitality.
+
+**Tagline:** Every stay. Simply managed.
 
 ## Live
 
@@ -16,13 +18,12 @@ Marketing site for **Roomstral** — property management software for hospitalit
 - `/features` — What the product does
 - `/contact` — Get in touch
 
-**Try the demo** links to the separate demo app (`NEXT_PUBLIC_DEMO_URL`), where visitors pick a role (owner, manager, receptionist, technician, guest).
+**Try the demo** links to the separate demo app (`NEXT_PUBLIC_DEMO_URL`).
 
 ## Local
 
 ```bash
 cp .env.example .env.local
-# set NEXT_PUBLIC_DEMO_URL to your demo deploy (or local DEMO_MODE PMS)
 npm run dev
 ```
 
@@ -30,7 +31,7 @@ npm run dev
 
 | Variable | Purpose |
 |----------|---------|
-| `NEXT_PUBLIC_DEMO_URL` | Base URL of the demo PMS (role picker). Default `http://localhost:3001` |
-| `NEXT_PUBLIC_CONTACT_EMAIL` | Contact form / mailto target |
+| `NEXT_PUBLIC_DEMO_URL` | Demo PMS URL (default production demo) |
+| `NEXT_PUBLIC_CONTACT_EMAIL` | Contact mailto target |
 
 This repo is marketing only. It does not connect to a hotel database.

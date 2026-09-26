@@ -15,7 +15,7 @@ export function ContactForm() {
     const property = String(data.get('property') || '').trim()
     const message = String(data.get('message') || '').trim()
 
-    const subject = encodeURIComponent(`Roomstral enquiry from ${name || 'website'}`)
+    const subject = encodeURIComponent(`roomtral enquiry from ${name || 'website'}`)
     const body = encodeURIComponent(
       [`Name: ${name}`, `Email: ${email}`, `Property: ${property}`, '', message].join('\n'),
     )
@@ -25,13 +25,13 @@ export function ContactForm() {
 
   if (sent) {
     return (
-      <div className="rounded-[2rem] bg-teal-mist p-8 sm:p-10">
-        <h2 className="font-[family-name:var(--font-display)] text-2xl font-semibold text-teal-deep">
+      <div className="rounded-[2rem] bg-brand-mist p-8 sm:p-10">
+        <h2 className="font-[family-name:var(--font-display)] text-2xl font-bold text-brand-deep">
           Your mail client should open next
         </h2>
         <p className="mt-3 text-sm text-ink-soft">
           If it does not, email us directly at{' '}
-          <a className="font-medium text-teal underline" href={`mailto:${site.contactEmail}`}>
+          <a className="font-medium text-brand underline" href={`mailto:${site.contactEmail}`}>
             {site.contactEmail}
           </a>
           .
@@ -55,14 +55,14 @@ export function ContactForm() {
             name="message"
             required
             rows={5}
-            className="focus-ring mt-2 w-full resize-y rounded-2xl bg-chalk px-4 py-3 text-sm text-ink outline-none ring-1 ring-transparent transition placeholder:text-ink-soft/50 focus:bg-white focus:ring-teal/30"
+            className="focus-ring mt-2 w-full resize-y rounded-2xl bg-chalk px-4 py-3 text-sm text-ink outline-none ring-1 ring-transparent transition placeholder:text-ink-soft/50 focus:bg-white focus:ring-brand/30"
             placeholder="How many rooms, what you run today, what you want to try…"
           />
         </label>
       </div>
       <button
         type="submit"
-        className="focus-ring mt-8 inline-flex w-full items-center justify-center rounded-xl bg-teal px-5 py-3.5 text-sm font-semibold text-white transition hover:bg-teal-deep sm:w-auto"
+          className="focus-ring mt-8 inline-flex w-full items-center justify-center rounded-xl bg-brand px-5 py-3.5 text-sm font-semibold text-white transition hover:bg-brand-deep sm:w-auto"
       >
         Send message
       </button>
@@ -91,7 +91,7 @@ function Field({
         type={type}
         required={required}
         autoComplete={autoComplete}
-        className="focus-ring mt-2 w-full rounded-2xl bg-chalk px-4 py-3 text-sm text-ink outline-none ring-1 ring-transparent transition placeholder:text-ink-soft/50 focus:bg-white focus:ring-teal/30"
+        className="focus-ring mt-2 w-full rounded-2xl bg-chalk px-4 py-3 text-sm text-ink outline-none ring-1 ring-transparent transition placeholder:text-ink-soft/50 focus:bg-white focus:ring-brand/30"
       />
     </label>
   )

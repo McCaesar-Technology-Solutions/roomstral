@@ -3,8 +3,9 @@
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { useState } from 'react'
+import { BrandMark } from '@/components/brand-mark'
 import { DemoCta } from '@/components/demo-cta'
-import { nav, site } from '@/lib/site'
+import { nav } from '@/lib/site'
 
 export function SiteHeader() {
   const pathname = usePathname()
@@ -13,11 +14,7 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-line/70 bg-paper/90 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-5 sm:px-8">
-        <Link href="/" className="focus-ring group flex items-baseline gap-1.5">
-          <span className="font-[family-name:var(--font-display)] text-2xl font-semibold tracking-tight text-ink">
-            {site.name}
-          </span>
-        </Link>
+        <BrandMark priority />
 
         <nav className="hidden items-center gap-8 md:flex" aria-label="Primary">
           {nav.map((item) => {
@@ -27,7 +24,7 @@ export function SiteHeader() {
                 key={item.href}
                 href={item.href}
                 className={`focus-ring text-sm font-medium transition ${
-                  active ? 'text-teal' : 'text-ink-soft hover:text-ink'
+                  active ? 'text-brand' : 'text-ink-soft hover:text-ink'
                 }`}
               >
                 {item.label}
