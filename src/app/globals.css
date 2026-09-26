@@ -1,15 +1,15 @@
 @import "tailwindcss";
 
 :root {
-  /* From roomtral logo — teal slate */
-  --brand: #205058;
-  --brand-deep: #163a40;
-  --brand-mist: #d9ecee;
-  --ink: #0a0a0a;
-  --ink-soft: #3d4548;
-  --chalk: #f2f4f4;
-  --paper: #f9f9f9;
-  --line: #d8dedf;
+  /* Roomtral Brand Identity Book v1.0 — September 2026 */
+  --brand: #07575b;
+  --brand-deep: #054548;
+  --brand-mist: #e5f3ef;
+  --ink: #202b2d;
+  --ink-soft: #3d4a4c;
+  --chalk: #f7f9f8;
+  --paper: #f7f9f8;
+  --line: #d5e0dd;
   --white: #ffffff;
   --background: var(--paper);
   --foreground: var(--ink);
@@ -27,8 +27,8 @@
   --color-paper: var(--paper);
   --color-line: var(--line);
   --font-sans: var(--font-body);
-  --font-display: var(--font-display);
-  --font-brand: var(--font-brand);
+  --font-display: var(--font-body);
+  --font-brand: var(--font-body);
 }
 
 * {
@@ -43,8 +43,8 @@ body {
   margin: 0;
   background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-body), system-ui, sans-serif;
-  line-height: 1.55;
+  font-family: var(--font-body), system-ui, Arial, sans-serif;
+  line-height: 1.5;
 }
 
 ::selection {

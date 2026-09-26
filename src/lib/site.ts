@@ -1,13 +1,23 @@
 export const site = {
+  /** Logo / compact chrome — lowercase per identity book */
   name: 'roomtral',
-  displayName: 'roomtral',
+  /** Running text — title case */
+  displayName: 'Roomtral',
   tagline: 'Every stay. Simply managed.',
+  descriptor: 'Hotel & Apartment Management Software',
+  endorsement: 'A product of McCaesar Technology Solutions.',
   description:
-    'roomtral helps hospitality operators run front desk, billing, staff, and guest stays in one place — without the chaos of spreadsheets and chat threads.',
+    'Roomtral is hotel and apartment management software for property owners, managers, reception teams and finance staff — reservations, guests, rooms, billing and reporting in one place.',
   demoUrl: process.env.NEXT_PUBLIC_DEMO_URL?.trim() || 'https://roomstral-demo.vercel.app',
   contactEmail: process.env.NEXT_PUBLIC_CONTACT_EMAIL?.trim() || 'hello@roomtral.com',
   whatsapp: process.env.NEXT_PUBLIC_WHATSAPP?.trim() || '',
   logoSrc: '/logo.png',
+  colors: {
+    brand: '#07575B',
+    offWhite: '#F7F9F8',
+    charcoal: '#202B2D',
+    mint: '#E5F3EF',
+  },
 } as const
 
 export const nav = [

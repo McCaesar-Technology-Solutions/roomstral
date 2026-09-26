@@ -1,8 +1,10 @@
-# roomtral
+# Roomtral
 
-Marketing site for **roomtral** — property management software for hospitality.
+Marketing site for **Roomtral** — hotel and apartment management software.
 
 **Tagline:** Every stay. Simply managed.
+
+**Brand:** Roomtral Brand Identity Book v1.0 (deep teal `#07575B`, Plus Jakarta Sans, McCaesar Technology Solutions endorsement).
 
 ## Live
 
@@ -17,8 +19,7 @@ Marketing site for **roomtral** — property management software for hospitality
 - `/` — Landing
 - `/features` — What the product does
 - `/contact` — Get in touch
-
-**Try the demo** links to the separate demo app (`NEXT_PUBLIC_DEMO_URL`).
+- `/demo`, `/try`, `/try-demo` — Redirect to the interactive demo
 
 ## Local
 
@@ -31,7 +32,5 @@ npm run dev
 
 | Variable | Purpose |
 |----------|---------|
-| `NEXT_PUBLIC_DEMO_URL` | Demo PMS URL (default production demo) |
-| `NEXT_PUBLIC_CONTACT_EMAIL` | Contact mailto target |
-
-This repo is marketing only. It does not connect to a hotel database.
+| `NEXT_PUBLIC_DEMO_URL` | Base URL of the demo PMS (role picker). Default `https://roomstral-demo.vercel.app` |
+| `NEXT_PUBLIC_CONTACT_EMAIL` | Contact form / mailto target |

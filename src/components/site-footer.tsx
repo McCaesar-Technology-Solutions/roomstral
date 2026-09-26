@@ -11,7 +11,10 @@ export function SiteFooter() {
           <div className="inline-block rounded-xl bg-white px-3 py-2">
             <BrandMark href={null} className="!h-8" />
           </div>
-          <p className="mt-4 max-w-sm text-sm leading-relaxed text-white/75">{site.tagline}</p>
+          <p className="mt-4 max-w-sm text-sm font-normal leading-relaxed text-white/80">
+            {site.tagline}
+          </p>
+          <p className="mt-2 max-w-sm text-xs text-white/55">{site.descriptor}</p>
           <div className="mt-6">
             <DemoCta variant="ghost" />
           </div>
@@ -41,9 +44,13 @@ export function SiteFooter() {
         </div>
       </div>
       <div className="border-t border-white/10">
-        <p className="mx-auto max-w-6xl px-5 py-5 text-xs text-white/40 sm:px-8">
-          © {new Date().getFullYear()} {site.name}. Demo data is sample-only — not a live hotel.
-        </p>
+        <div className="mx-auto flex max-w-6xl flex-col gap-1 px-5 py-5 text-xs text-white/40 sm:flex-row sm:items-center sm:justify-between sm:px-8">
+          <p>
+            © {new Date().getFullYear()} {site.displayName}. Demo data is sample-only — not a live
+            hotel.
+          </p>
+          <p>{site.endorsement}</p>
+        </div>
       </div>
     </footer>
   )

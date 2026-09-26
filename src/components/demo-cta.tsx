@@ -15,7 +15,7 @@ export function DemoCta({
 
   const styles =
     variant === 'primary'
-      ? 'bg-brand text-white shadow-[0_10px_28px_rgba(32,80,88,0.28)] hover:bg-brand-deep hover:-translate-y-0.5'
+      ? 'bg-brand text-white shadow-[0_10px_28px_rgba(7,87,91,0.28)] hover:bg-brand-deep hover:-translate-y-0.5'
       : variant === 'dark'
         ? 'bg-ink text-white hover:bg-ink/90'
         : 'bg-white/10 text-white ring-1 ring-white/25 hover:bg-white/15'

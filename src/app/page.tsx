@@ -46,16 +46,19 @@ export default function HomePage() {
             <div className="reveal">
               <BrandMark href={null} className="!h-12 sm:!h-14" priority />
             </div>
-            <p className="reveal reveal-delay-1 mt-6 text-base font-medium text-ink-soft sm:text-lg">
+            <p className="reveal reveal-delay-1 mt-5 text-xs font-semibold uppercase tracking-[0.16em] text-brand">
+              {site.descriptor}
+            </p>
+            <p className="reveal reveal-delay-1 mt-3 text-base font-normal text-ink-soft sm:text-lg">
               {site.tagline}
             </p>
             <h1 className="reveal reveal-delay-2 mt-5 max-w-xl font-[family-name:var(--font-display)] text-[2.65rem] font-extrabold leading-[1.08] tracking-tight text-ink sm:text-6xl">
-              Run the property.
-              <span className="block text-brand">Not the spreadsheet.</span>
+              Your property,
+              <span className="block text-brand">clearly managed.</span>
             </h1>
             <p className="reveal reveal-delay-3 mt-6 max-w-md text-base text-ink-soft sm:text-lg">
-              Built for hospitality teams who need the desk, the money, and the staff in one calm
-              system.
+              {site.displayName} helps owners and staff stay organised across reservations, current
+              guests, rooms, billing and reporting — without implying every task is automated.
             </p>
             <div className="reveal reveal-delay-4 mt-9 flex flex-wrap items-center gap-3">
               <DemoCta />
@@ -70,7 +73,7 @@ export default function HomePage() {
 
           <div className="reveal reveal-delay-4 relative mx-auto w-full max-w-md lg:mx-0 lg:justify-self-end">
             <div
-              className="aspect-[4/5] overflow-hidden rounded-[1.75rem] bg-brand shadow-[0_30px_80px_rgba(32,80,88,0.35)]"
+              className="aspect-[4/5] overflow-hidden rounded-[1.75rem] bg-brand shadow-[0_30px_80px_rgba(7,87,91,0.35)]"
               aria-hidden
             >
               <div className="flex h-full flex-col justify-between p-6 text-white sm:p-8">

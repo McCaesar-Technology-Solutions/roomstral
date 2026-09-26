@@ -15,7 +15,7 @@ export function ContactForm() {
     const property = String(data.get('property') || '').trim()
     const message = String(data.get('message') || '').trim()
 
-    const subject = encodeURIComponent(`roomtral enquiry from ${name || 'website'}`)
+    const subject = encodeURIComponent(`Roomtral enquiry from ${name || 'website'}`)
     const body = encodeURIComponent(
       [`Name: ${name}`, `Email: ${email}`, `Property: ${property}`, '', message].join('\n'),
     )
