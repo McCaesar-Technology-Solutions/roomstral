@@ -8,7 +8,8 @@ export const site = {
   endorsement: 'A product of McCaesar Technology Solutions.',
   description:
     'Roomtral is hotel and apartment management software for property owners, managers, reception teams and finance staff — reservations, guests, rooms, billing and reporting in one place.',
-  demoUrl: process.env.NEXT_PUBLIC_DEMO_URL?.trim() || 'https://roomstral-demo.vercel.app',
+  demoUrl:
+    process.env.NEXT_PUBLIC_DEMO_URL?.trim() || 'https://roomstral-demo.vercel.app/?fresh=1',
   contactEmail: process.env.NEXT_PUBLIC_CONTACT_EMAIL?.trim() || 'hello@roomtral.com',
   whatsapp: process.env.NEXT_PUBLIC_WHATSAPP?.trim() || '',
   logoSrc: '/logo.png',
