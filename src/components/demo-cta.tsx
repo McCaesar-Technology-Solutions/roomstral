@@ -59,19 +59,3 @@ export function TextLink({
     </Link>
   )
 }
-
-export function TextLink({
-  href,
-  children,
-  className = '',
-}: {
-  href: string
-  children: React.ReactNode
-  className?: string
-}) {
-  return (
-    <Link href={href} className={`focus-ring ${className}`.trim()}>
-      {children}
-    </Link>
-  )
-}
