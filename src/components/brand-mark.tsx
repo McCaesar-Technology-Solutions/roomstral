@@ -25,7 +25,7 @@ export function BrandMark({
   if (!href) return img
 
   return (
-    <Link href={href} className="focus-ring inline-flex items-center">
+    <Link href={href} className="focus-ring inline-flex min-h-11 items-center">
       {img}
     </Link>
   )

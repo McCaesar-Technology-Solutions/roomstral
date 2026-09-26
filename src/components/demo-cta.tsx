@@ -21,7 +21,7 @@ export function DemoCta({
   label?: string
 }) {
   const base =
-    'focus-ring inline-flex items-center justify-center gap-2 rounded-2xl px-5 py-3 text-sm font-semibold tracking-wide transition duration-200 active:translate-y-px'
+    'focus-ring inline-flex min-h-11 items-center justify-center gap-2 rounded-2xl px-5 py-3 text-sm font-semibold tracking-wide transition duration-200 active:translate-y-px'
 
   const styles =
     variant === 'primary'

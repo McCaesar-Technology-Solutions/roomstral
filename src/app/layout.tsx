@@ -33,8 +33,16 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
   return (
     <html lang="en" className={`${plusJakarta.variable} h-full antialiased`}>
       <body className="flex min-h-full flex-col bg-paper font-sans text-ink">
+        <a
+          href="#main"
+          className="skip-link focus-ring inline-flex min-h-11 items-center rounded-2xl bg-brand px-4 text-sm font-semibold text-white"
+        >
+          Skip to content
+        </a>
         <SiteHeader />
-        <main className="flex-1">{children}</main>
+        <main id="main" tabIndex={-1} className="flex-1 scroll-mt-20 outline-none">
+          {children}
+        </main>
         <SiteFooter />
       </body>
     </html>

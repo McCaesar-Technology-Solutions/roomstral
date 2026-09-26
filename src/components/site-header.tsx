@@ -23,7 +23,8 @@ export function SiteHeader() {
               <Link
                 key={item.href}
                 href={item.href}
-                className={`focus-ring text-sm font-medium transition ${
+                aria-current={active ? 'page' : undefined}
+                className={`focus-ring inline-flex min-h-11 items-center text-sm font-medium transition ${
                   active ? 'text-brand' : 'text-ink-soft hover:text-ink'
                 }`}
               >
@@ -34,19 +35,19 @@ export function SiteHeader() {
         </nav>
 
         <div className="hidden md:block">
-          <DemoCta className="!px-4 !py-2.5 !text-xs" />
+          <DemoCta className="min-h-11" />
         </div>
 
         <button
           type="button"
-          className="focus-ring rounded-2xl p-2 text-ink md:hidden"
+          className="focus-ring inline-flex min-h-11 min-w-11 cursor-pointer flex-col items-center justify-center gap-1.5 rounded-2xl text-ink md:hidden"
           aria-expanded={open}
           aria-controls="mobile-nav"
           aria-label={open ? 'Close menu' : 'Open menu'}
           onClick={() => setOpen((v) => !v)}
         >
           <span className="block h-0.5 w-5 bg-current" />
-          <span className="mt-1.5 block h-0.5 w-5 bg-current" />
+          <span className="block h-0.5 w-5 bg-current" />
         </button>
       </div>
 
@@ -57,8 +58,9 @@ export function SiteHeader() {
               <Link
                 key={item.href}
                 href={item.href}
+                aria-current={pathname === item.href ? 'page' : undefined}
                 onClick={() => setOpen(false)}
-                className="focus-ring py-1 text-base font-medium text-ink"
+                className="focus-ring flex min-h-11 items-center text-base font-medium text-ink"
               >
                 {item.label}
               </Link>
