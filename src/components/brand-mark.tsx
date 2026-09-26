@@ -15,8 +15,8 @@ export function BrandMark({
     <Image
       src={site.logoSrc}
       alt={site.name}
-      width={200}
-      height={71}
+      width={300}
+      height={81}
       priority={priority}
       className={`h-9 w-auto sm:h-10 ${className}`.trim()}
     />
