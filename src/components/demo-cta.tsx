@@ -17,7 +17,7 @@ export function DemoCta({
   label = 'Try the demo',
 }: {
   className?: string
-  variant?: 'primary' | 'ghost' | 'dark'
+  variant?: 'primary' | 'ghost' | 'dark' | 'inverse'
   label?: string
 }) {
   const base =
@@ -25,10 +25,12 @@ export function DemoCta({
 
   const styles =
     variant === 'primary'
-      ? 'bg-brand text-white shadow-[0_10px_28px_rgba(7,87,91,0.22)] hover:bg-brand-deep'
+      ? 'bg-brand !text-white shadow-[0_10px_28px_rgba(7,87,91,0.22)] hover:bg-brand-deep'
       : variant === 'dark'
-        ? 'bg-ink text-white hover:bg-ink/90'
-        : 'bg-white/10 text-white ring-1 ring-white/25 hover:bg-white/15'
+        ? 'bg-ink !text-white hover:bg-ink/90'
+        : variant === 'inverse'
+          ? 'bg-paper !text-brand shadow-[0_10px_28px_rgba(5,30,32,0.28)] hover:bg-white'
+          : 'bg-white/10 !text-white ring-1 ring-white/25 hover:bg-white/15'
 
   return (
     <a

@@ -5,10 +5,12 @@ import { site } from '@/lib/site'
 export function BrandMark({
   href = '/',
   className = '',
+  linkClassName = '',
   priority = false,
 }: {
   href?: string | null
   className?: string
+  linkClassName?: string
   priority?: boolean
 }) {
   const img = (
@@ -25,7 +27,7 @@ export function BrandMark({
   if (!href) return img
 
   return (
-    <Link href={href} className="focus-ring inline-flex min-h-11 items-center">
+    <Link href={href} className={`focus-ring inline-flex min-h-11 items-center ${linkClassName}`.trim()}>
       {img}
     </Link>
   )

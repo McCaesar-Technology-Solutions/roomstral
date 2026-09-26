@@ -62,7 +62,7 @@ export function ContactForm() {
       </div>
       <button
         type="submit"
-          className="focus-ring mt-8 inline-flex w-full items-center justify-center rounded-2xl bg-brand px-5 py-3.5 text-sm font-semibold text-white shadow-[0_10px_28px_rgba(7,87,91,0.22)] transition hover:bg-brand-deep active:translate-y-px sm:w-auto"
+          className="focus-ring mt-8 inline-flex w-full items-center justify-center rounded-2xl bg-brand px-5 py-3.5 text-sm font-semibold !text-white shadow-[0_10px_28px_rgba(7,87,91,0.22)] transition hover:bg-brand-deep active:translate-y-px sm:w-auto"
       >
         Send message
       </button>
