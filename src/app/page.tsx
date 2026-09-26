@@ -1,6 +1,7 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import { BrandMark } from '@/components/brand-mark'
+import { ContactDetails } from '@/components/contact-details'
 import { DemoCta } from '@/components/demo-cta'
 import { site } from '@/lib/site'
 
@@ -201,6 +202,18 @@ export default function HomePage() {
         >
           See features
         </Link>
+      </section>
+
+      <section className="mx-auto w-full max-w-6xl px-5 pb-4 sm:px-8">
+        <h2 className="max-w-[16ch] text-3xl font-semibold tracking-tight text-ink sm:text-4xl">
+          Talk to McCaesar.
+        </h2>
+        <p className="mt-4 max-w-xl text-base leading-relaxed text-ink-soft">
+          The company behind Roomtral. Call, email, or visit the office in Achimota.
+        </p>
+        <div className="mt-8 rounded-2xl bg-brand-mist p-5 sm:p-6">
+          <ContactDetails />
+        </div>
       </section>
 
       <section className="bg-brand-mist">

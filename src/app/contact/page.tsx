@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { ContactDetails } from '@/components/contact-details'
 import { ContactForm } from '@/components/contact-form'
 import { DemoCta } from '@/components/demo-cta'
 import { site } from '@/lib/site'
@@ -21,19 +22,9 @@ export default function ContactPage() {
           will get back to you.
         </p>
 
-        <div className="mt-10 space-y-4 text-sm">
-          <p>
-            <span className="block text-xs font-semibold uppercase tracking-[0.14em] text-ink-soft/70">
-              Email
-            </span>
-            <a
-              href={`mailto:${site.contactEmail}`}
-              className="focus-ring mt-1 inline-block font-medium text-brand"
-            >
-              {site.contactEmail}
-            </a>
-          </p>
-          <div className="pt-4">
+        <div className="mt-10">
+          <ContactDetails layout="stack" />
+          <div className="pt-8">
             <p className="text-xs font-semibold uppercase tracking-[0.14em] text-ink-soft/70">
               Prefer to look first?
             </p>

@@ -1,11 +1,12 @@
 import Link from 'next/link'
 import { BrandMark } from '@/components/brand-mark'
+import { ContactDetails } from '@/components/contact-details'
 import { nav, site } from '@/lib/site'
 
 export function SiteFooter() {
   return (
     <footer className="mt-auto border-t border-line bg-brand text-white">
-      <div className="mx-auto grid max-w-6xl gap-10 px-5 py-14 sm:px-8 md:grid-cols-[1.4fr_1fr_1fr]">
+      <div className="mx-auto grid max-w-6xl gap-10 px-5 py-14 sm:px-8 md:grid-cols-[1.1fr_0.7fr_1.4fr]">
         <div>
           <div className="inline-block rounded-2xl bg-white px-3 py-2">
             <BrandMark href={null} className="!h-8" />
@@ -31,12 +32,9 @@ export function SiteFooter() {
 
         <div>
           <p className="text-xs font-semibold uppercase tracking-[0.16em] text-white/80">Contact</p>
-          <a
-            href={`mailto:${site.contactEmail}`}
-            className="focus-ring mt-2 inline-flex min-h-11 items-center text-sm text-white/80 hover:text-white"
-          >
-            {site.contactEmail}
-          </a>
+          <div className="mt-4">
+            <ContactDetails tone="on-brand" layout="stack" />
+          </div>
         </div>
       </div>
       <div className="border-t border-white/10">

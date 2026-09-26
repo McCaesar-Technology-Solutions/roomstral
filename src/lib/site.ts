@@ -10,7 +10,13 @@ export const site = {
     'Roomtral is hotel and apartment management software for property owners, managers, reception teams and finance staff — reservations, guests, rooms, billing and reporting in one place.',
   demoUrl:
     process.env.NEXT_PUBLIC_DEMO_URL?.trim() || 'https://roomstral-demo.vercel.app/?fresh=1',
-  contactEmail: process.env.NEXT_PUBLIC_CONTACT_EMAIL?.trim() || 'hello@roomtral.com',
+  contactEmail: process.env.NEXT_PUBLIC_CONTACT_EMAIL?.trim() || 'info@mccaesartechnology.com',
+  phones: [
+    { label: '+233 59 290 2976', href: 'tel:+233592902976' },
+    { label: '+233 50 087 0961', href: 'tel:+233500870961' },
+  ],
+  address: 'GJ 45 Star Avenue Opposite Ga North Municipal Hospital, Achimota, Greater Accra',
+  addressHref: 'https://www.mccaesartechnology.com/#',
   whatsapp: process.env.NEXT_PUBLIC_WHATSAPP?.trim() || '',
   logoSrc: '/logo.png',
   colors: {
