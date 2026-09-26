@@ -29,7 +29,7 @@ const roles = [
 export default function HomePage() {
   return (
     <>
-      <section className="relative overflow-hidden bg-brand text-white">
+      <section className="sticky top-0 z-0 -mt-16 h-dvh overflow-hidden bg-brand pt-16 text-white">
         <div aria-hidden className="pointer-events-none absolute inset-0">
           <p className="absolute -left-10 top-[42%] text-[5rem] font-semibold leading-none tracking-tight text-white/[0.035] sm:text-[6.5rem]">
             202
@@ -73,7 +73,8 @@ export default function HomePage() {
               <div aria-hidden className="relative z-0 mx-auto -mt-px h-10 w-20 bg-black" />
               <div aria-hidden className="relative z-0 mx-auto h-3.5 w-72 rounded-b-2xl bg-black shadow-[0_16px_30px_rgba(5,30,32,0.25)] sm:w-96" />
 
-              <div className="absolute top-0 left-[2%] z-10 hidden w-[11.25rem] -translate-x-[72%] -translate-y-[68%] -rotate-2 rounded-[14px] border border-[rgba(229,243,239,0.7)] bg-[linear-gradient(168deg,rgba(229,243,239,0.95)_0%,rgba(247,249,248,0.98)_100%)] px-3.5 py-3 text-ink shadow-[inset_0_1px_0_rgba(255,255,255,0.92),0_14px_32px_-12px_rgba(7,87,91,0.28)] lg:block">
+              <div className="hero-note hero-note--occupancy absolute top-0 left-[2%] z-10 hidden lg:block">
+              <div className="w-[11.25rem] -translate-x-[72%] -translate-y-[68%] -rotate-2 rounded-[14px] border border-[rgba(229,243,239,0.7)] bg-[linear-gradient(168deg,rgba(229,243,239,0.95)_0%,rgba(247,249,248,0.98)_100%)] px-3.5 py-3 text-ink shadow-[inset_0_1px_0_rgba(255,255,255,0.92),0_14px_32px_-12px_rgba(7,87,91,0.28)]">
                 <div className="flex items-center gap-2">
                   <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-[rgba(229,243,239,0.9)] text-brand shadow-[inset_0_0_0_1px_rgba(7,87,91,0.12)]">
                     <svg viewBox="0 0 24 24" className="h-3.5 w-3.5" fill="none" stroke="currentColor" strokeWidth="2.25" aria-hidden>
@@ -90,8 +91,10 @@ export default function HomePage() {
                 </div>
                 <p className="mt-1.5 truncate text-[0.6875rem] text-ink-soft">1 of 4 rooms</p>
               </div>
+              </div>
 
-              <div className="absolute top-[66%] -left-3 z-10 hidden w-[11.25rem] -translate-x-[62%] rotate-1 rounded-[14px] border border-[rgba(45,143,133,0.28)] bg-[linear-gradient(168deg,#e5f4f2_0%,#ffffff_100%)] px-3.5 py-3 text-ink shadow-[inset_0_1px_0_rgba(255,255,255,0.92),0_14px_32px_-12px_rgba(7,87,91,0.28)] lg:block">
+              <div className="hero-note hero-note--inhouse absolute top-[66%] -left-3 z-10 hidden lg:block">
+              <div className="w-[11.25rem] -translate-x-[62%] rotate-1 rounded-[14px] border border-[rgba(45,143,133,0.28)] bg-[linear-gradient(168deg,#e5f4f2_0%,#ffffff_100%)] px-3.5 py-3 text-ink shadow-[inset_0_1px_0_rgba(255,255,255,0.92),0_14px_32px_-12px_rgba(7,87,91,0.28)]">
                 <div className="flex items-center gap-2">
                   <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-[rgba(45,143,133,0.16)] text-[#1a6b63] shadow-[inset_0_0_0_1px_rgba(45,143,133,0.2)]">
                     <svg viewBox="0 0 24 24" className="h-3.5 w-3.5" fill="none" stroke="currentColor" strokeWidth="2.25" aria-hidden>
@@ -106,8 +109,10 @@ export default function HomePage() {
                 <p className="mt-2 text-[1.75rem] font-bold leading-none tracking-tight tabular-nums">1</p>
                 <p className="mt-1.5 truncate text-[0.6875rem] text-ink-soft">Guests checked in</p>
               </div>
+              </div>
 
-              <div className="absolute top-[34%] -right-1 z-10 hidden w-[11.25rem] translate-x-[46%] -rotate-1 rounded-[14px] border border-[rgba(37,99,235,0.16)] bg-[linear-gradient(168deg,#e4edfc_0%,#ffffff_100%)] px-3.5 py-3 text-ink shadow-[inset_0_1px_0_rgba(255,255,255,0.92),0_14px_32px_-12px_rgba(7,87,91,0.28)] lg:block">
+              <div className="hero-note hero-note--arrivals absolute top-[34%] -right-1 z-10 hidden lg:block">
+              <div className="w-[11.25rem] translate-x-[46%] -rotate-1 rounded-[14px] border border-[rgba(37,99,235,0.16)] bg-[linear-gradient(168deg,#e4edfc_0%,#ffffff_100%)] px-3.5 py-3 text-ink shadow-[inset_0_1px_0_rgba(255,255,255,0.92),0_14px_32px_-12px_rgba(7,87,91,0.28)]">
                 <div className="flex items-center gap-2">
                   <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-[rgba(37,99,235,0.12)] text-[#1d4ed8] shadow-[inset_0_0_0_1px_rgba(37,99,235,0.16)]">
                     <svg viewBox="0 0 24 24" className="h-3.5 w-3.5" fill="none" stroke="currentColor" strokeWidth="2.25" aria-hidden>
@@ -120,6 +125,7 @@ export default function HomePage() {
                 <p className="mt-2 text-[1.75rem] font-bold leading-none tracking-tight tabular-nums">1</p>
                 <p className="mt-1.5 truncate text-[0.6875rem] text-ink-soft">Checking in today</p>
               </div>
+              </div>
             </div>
             <figcaption className="relative mt-6 text-center text-sm text-white/80">
               {site.endorsement}
@@ -128,6 +134,7 @@ export default function HomePage() {
         </div>
       </section>
 
+      <div className="relative z-10 bg-paper shadow-[0_-28px_60px_rgba(5,30,32,0.22)]">
       <section className="mx-auto w-full max-w-6xl px-5 pb-8 pt-16 sm:px-8 sm:pt-24">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <h2 className="max-w-[16ch] text-3xl font-semibold tracking-tight text-ink sm:text-4xl">
@@ -229,6 +236,7 @@ export default function HomePage() {
           <BrandMark href={null} className="!h-14 sm:!h-16" />
         </div>
       </section>
+      </div>
     </>
   )
 }

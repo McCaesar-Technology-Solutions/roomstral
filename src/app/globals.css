@@ -65,6 +65,48 @@ body {
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+
+  .hero-note {
+    animation: none;
+  }
+}
+
+@keyframes hero-note-in {
+  0% {
+    opacity: 0;
+    transform: translate3d(var(--note-x), var(--note-y), 0);
+  }
+  70% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.hero-note {
+  --note-x: 0px;
+  --note-y: 12px;
+  animation: hero-note-in 1.7s cubic-bezier(0.4, 0, 0.15, 1) both;
+}
+
+.hero-note--occupancy {
+  --note-x: -0.85rem;
+  --note-y: -1rem;
+  animation-delay: 0.15s;
+}
+
+.hero-note--inhouse {
+  --note-x: -1rem;
+  --note-y: 0.65rem;
+  animation-delay: 0.35s;
+}
+
+.hero-note--arrivals {
+  --note-x: 1rem;
+  --note-y: 0.4rem;
+  animation-delay: 0.55s;
 }
 
 .focus-ring:focus-visible {
