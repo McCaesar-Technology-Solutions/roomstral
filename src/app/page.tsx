@@ -1,30 +1,24 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import { BrandMark } from '@/components/brand-mark'
 import { ContactDetails } from '@/components/contact-details'
-import { DemoCta } from '@/components/demo-request'
 import { site } from '@/lib/site'
 
-const stays = [
-  { guest: 'Ama Mensah', room: '202', detail: '2 nights', status: 'Arriving' },
-  { guest: 'Kwame Boateng', room: '105', detail: 'Paid in full', status: 'In house' },
-  { guest: 'Efua Darko', room: '310', detail: 'Leaves at 11', status: 'Due out' },
-  { guest: 'Yaw Owusu', room: '118', detail: 'GHS 480 open', status: 'Balance due' },
-]
-
-const billLines = [
-  { label: 'Room 202, 2 nights', amount: 'GHS 1,600' },
-  { label: 'Levy', amount: 'GHS 260' },
-  { label: 'Collected at the desk', amount: 'GHS 1,240' },
-]
-
-const roles = [
-  { role: 'Owner', line: 'The portfolio, the month, and payroll.' },
-  { role: 'Manager', line: 'The day, the complaints, the draft pay.' },
-  { role: 'Receptionist', line: 'The book, the check-in, the payment.' },
-  { role: 'Technician', line: 'The repair. Not the invoice.' },
-  { role: 'Guest', line: 'Chat, requests, and their own bill.' },
-]
+function ProductShot({ src, alt }: { src: string; alt: string }) {
+  return (
+    <figure className="overflow-hidden rounded-2xl bg-black p-2 shadow-[0_24px_50px_rgba(7,87,91,0.16)] sm:p-2.5">
+      <div className="relative aspect-[16/10] overflow-hidden rounded-xl bg-brand-mist">
+        <Image
+          src={src}
+          alt={alt}
+          width={1440}
+          height={900}
+          sizes="(min-width: 896px) 56rem, 100vw"
+          className="h-full w-full object-cover object-top"
+        />
+      </div>
+    </figure>
+  )
+}
 
 export default function HomePage() {
   return (
@@ -135,83 +129,85 @@ export default function HomePage() {
       </section>
 
       <div className="relative z-10 bg-paper shadow-[0_-28px_60px_rgba(5,30,32,0.22)]">
-      <section className="mx-auto w-full max-w-6xl px-5 pb-8 pt-16 sm:px-8 sm:pt-24">
-        <div className="flex flex-wrap items-end justify-between gap-4">
+      <section className="bg-[#e5f3ef]">
+      <div className="mx-auto grid w-full max-w-6xl items-center gap-8 px-5 py-16 sm:px-8 sm:py-20 lg:grid-cols-[minmax(16rem,0.72fr)_minmax(0,1.28fr)] lg:gap-12">
+        <div>
           <h2 className="max-w-[16ch] text-3xl font-semibold tracking-tight text-ink sm:text-4xl">
-            WhatsApp is not the arrival list.
+            See who is arriving, in house, and due out.
           </h2>
-          <p className="text-sm text-ink-soft">Sample night</p>
+          <p className="mt-3 max-w-sm text-base text-ink-soft">
+            Arrivals, departures, and unpaid stays sit on the desk.
+          </p>
         </div>
-        <div className="mt-8 hidden grid-cols-[1.4fr_0.5fr_1fr_0.8fr] gap-4 px-5 text-sm text-ink-soft sm:grid">
-          <span>Guest</span>
-          <span>Room</span>
-          <span>Note</span>
-          <span>Status</span>
-        </div>
-        <ul className="mt-3 flex flex-col gap-2 sm:mt-2">
-          {stays.map((stay) => (
-            <li
-              key={stay.room}
-              className="grid gap-1 rounded-2xl bg-brand-mist px-5 py-4 sm:grid-cols-[1.4fr_0.5fr_1fr_0.8fr] sm:items-center sm:gap-4"
-            >
-              <span className="text-lg font-medium tracking-tight text-ink">{stay.guest}</span>
-              <span className="text-base text-ink-soft sm:text-ink">{stay.room}</span>
-              <span className="text-base text-ink-soft">{stay.detail}</span>
-              <span className="text-sm font-semibold text-brand">{stay.status}</span>
-            </li>
-          ))}
-        </ul>
+        <ProductShot
+          src="/features/front-desk.jpg"
+          alt="Reception dashboard with occupancy, in-house guests, arrivals, and departures"
+        />
+      </div>
       </section>
 
-      <section className="mt-16 bg-brand text-white sm:mt-24">
-        <div className="mx-auto grid w-full max-w-6xl items-center gap-12 px-5 py-16 sm:px-8 sm:py-24 lg:grid-cols-[0.9fr_1.1fr]">
-          <div>
-            <h2 className="max-w-[14ch] text-3xl font-semibold tracking-tight sm:text-4xl">
-              Partial payments and levies stay on the bill.
-            </h2>
-            <p className="mt-4 max-w-[36ch] text-base leading-relaxed text-white/80">
-              What was collected and what is still due sit on the same invoice.
-            </p>
-          </div>
-          <div className="rounded-2xl bg-paper p-6 text-ink shadow-[0_24px_60px_rgba(5,30,32,0.28)] sm:p-8">
-            <p className="text-sm text-ink-soft">Sample bill · Ama Mensah</p>
-            <ul className="mt-6 flex flex-col gap-4">
-              {billLines.map((line) => (
-                <li key={line.label} className="flex items-baseline justify-between gap-6 text-base">
-                  <span className="text-ink-soft">{line.label}</span>
-                  <span className="font-medium tabular-nums text-ink">{line.amount}</span>
-                </li>
-              ))}
-            </ul>
-            <div className="mt-6 flex items-baseline justify-between gap-6 rounded-2xl bg-brand-mist px-4 py-4">
-              <span className="text-base font-medium text-ink">Still due</span>
-              <span className="text-2xl font-semibold tabular-nums tracking-tight text-brand">GHS 620</span>
+      <section className="bg-[#f7f9f8]">
+      <div className="mx-auto grid w-full max-w-6xl items-center gap-8 px-5 py-16 sm:px-8 sm:py-20 lg:grid-cols-[minmax(16rem,0.72fr)_minmax(0,1.28fr)] lg:gap-12">
+        <div>
+          <h2 className="max-w-[14ch] text-3xl font-semibold tracking-tight text-ink sm:text-4xl">
+            See what was paid and what is still due.
+          </h2>
+          <p className="mt-3 max-w-sm text-base text-ink-soft">
+            The levy and the balance stay on the same invoice.
+          </p>
+        </div>
+        <ProductShot
+          src="/features/billing.jpg"
+          alt="Billing screen with revenue totals and a partial invoice"
+        />
+      </div>
+      </section>
+
+      <section className="bg-[#d3ebe6]">
+      <div className="mx-auto grid w-full max-w-6xl items-center gap-8 px-5 py-16 sm:px-8 sm:py-20 lg:grid-cols-[minmax(16rem,0.72fr)_minmax(0,1.28fr)] lg:gap-12">
+        <div>
+          <h2 className="max-w-[14ch] text-3xl font-semibold tracking-tight text-ink sm:text-4xl">
+            Each person opens their own work.
+          </h2>
+          <p className="mt-3 max-w-sm text-base text-ink-soft">
+            The owner sees the money. The guest sees their stay.
+          </p>
+          <Link
+            href="/features"
+            className="focus-ring mt-6 inline-flex min-h-11 items-center text-sm font-semibold text-brand hover:text-brand-deep"
+          >
+            See the screens
+          </Link>
+        </div>
+        <div className="grid items-end gap-4 sm:grid-cols-[minmax(0,1fr)_9.5rem] sm:gap-5">
+          <figure>
+            <ProductShot
+              src="/features/payroll.jpg"
+              alt="Owner payroll overview with period totals and pay-run actions"
+            />
+            <figcaption className="mt-3 text-sm font-semibold text-brand">Owner</figcaption>
+          </figure>
+          <figure>
+            <div className="overflow-hidden rounded-[1.6rem] bg-black p-1.5 shadow-[0_24px_50px_rgba(7,87,91,0.18)]">
+              <div className="overflow-hidden rounded-[1.25rem] bg-brand-mist">
+                <Image
+                  src="/features/guest.jpg"
+                  alt="Guest stay screen with housekeeping, issue, and message actions"
+                  width={390}
+                  height={844}
+                  sizes="152px"
+                  className="h-auto w-full"
+                />
+              </div>
             </div>
-          </div>
+            <figcaption className="mt-3 text-sm font-semibold text-brand">Guest</figcaption>
+          </figure>
         </div>
+      </div>
       </section>
 
-      <section className="mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 sm:py-24">
-        <h2 className="max-w-[18ch] text-3xl font-semibold tracking-tight text-ink sm:text-4xl">
-          The owner and the technician do not share one sheet.
-        </h2>
-        <ul className="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
-          {roles.map((item) => (
-            <li key={item.role} className="rounded-2xl bg-brand-mist p-5">
-              <p className="text-sm font-semibold text-brand">{item.role}</p>
-              <p className="mt-3 text-base leading-snug text-ink">{item.line}</p>
-            </li>
-          ))}
-        </ul>
-        <Link
-          href="/features"
-          className="focus-ring mt-8 inline-flex min-h-11 items-center text-sm font-semibold text-brand hover:text-brand-deep"
-        >
-          See features
-        </Link>
-      </section>
-
-      <section className="mx-auto w-full max-w-6xl px-5 pb-4 sm:px-8">
+      <section className="bg-[#f7f9f8]">
+      <div className="mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 sm:py-20">
         <h2 className="max-w-[22ch] text-3xl font-semibold tracking-tight text-ink sm:text-4xl">
           Talk to McCaesar Technology Solutions.
         </h2>
@@ -221,21 +217,9 @@ export default function HomePage() {
         <div className="mt-8 rounded-2xl bg-brand-mist p-5 sm:p-6">
           <ContactDetails />
         </div>
+      </div>
       </section>
 
-      <section className="bg-brand-mist">
-        <div className="mx-auto flex w-full max-w-6xl flex-col gap-10 px-5 py-16 sm:px-8 sm:py-20 md:flex-row md:items-center md:justify-between">
-          <div className="max-w-xl">
-            <h2 className="text-3xl font-semibold tracking-tight text-ink sm:text-4xl">
-              Open a sample hotel and walk the desk.
-            </h2>
-            <div className="mt-8">
-              <DemoCta />
-            </div>
-          </div>
-          <BrandMark href={null} className="!h-14 sm:!h-16" />
-        </div>
-      </section>
       </div>
     </>
   )

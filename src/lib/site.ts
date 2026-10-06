@@ -15,7 +15,7 @@ export const site = {
   ],
   address: 'GJ 45 Star Avenue Opposite Ga North Municipal Hospital, Achimota, Greater Accra',
   addressHref: 'https://www.mccaesartechnology.com/#',
-  whatsapp: process.env.NEXT_PUBLIC_WHATSAPP?.trim() || '',
+  whatsapp: process.env.NEXT_PUBLIC_WHATSAPP?.trim() || '233592902976',
   logoSrc: '/logo.png',
   colors: {
     brand: '#07575B',

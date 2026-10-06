@@ -15,11 +15,17 @@ export function ContactForm() {
     const property = String(data.get('property') || '').trim()
     const message = String(data.get('message') || '').trim()
 
-    const subject = encodeURIComponent(`Roomtral enquiry from ${name || 'website'}`)
-    const body = encodeURIComponent(
-      [`Name: ${name}`, `Email: ${email}`, `Property: ${property}`, '', message].join('\n'),
+    const text = encodeURIComponent(
+      [
+        'Roomtral enquiry',
+        `Name: ${name}`,
+        `Email: ${email}`,
+        `Property: ${property || '—'}`,
+        '',
+        message,
+      ].join('\n'),
     )
-    window.location.href = `mailto:${site.contactEmail}?subject=${subject}&body=${body}`
+    window.open(`https://wa.me/${site.whatsapp}?text=${text}`, '_blank', 'noopener,noreferrer')
     setSent(true)
   }
 
@@ -27,12 +33,17 @@ export function ContactForm() {
     return (
       <div className="rounded-2xl bg-brand-mist p-8 sm:p-10">
         <h2 className="font-[family-name:var(--font-display)] text-2xl font-bold text-brand-deep">
-          Your mail client should open next
+          WhatsApp should open with your message
         </h2>
         <p className="mt-3 text-sm text-ink-soft">
-          If it does not, email us directly at{' '}
-          <a className="font-medium text-brand underline" href={`mailto:${site.contactEmail}`}>
-            {site.contactEmail}
+          The text is filled in. Press send there. If WhatsApp does not open,{' '}
+          <a
+            className="font-medium text-brand underline"
+            href={`https://wa.me/${site.whatsapp}`}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            message us on WhatsApp
           </a>
           .
         </p>
@@ -64,7 +75,7 @@ export function ContactForm() {
         type="submit"
           className="focus-ring mt-8 inline-flex w-full items-center justify-center rounded-2xl bg-brand px-5 py-3.5 text-sm font-semibold !text-white shadow-[0_10px_28px_rgba(7,87,91,0.22)] transition hover:bg-brand-deep active:translate-y-px sm:w-auto"
       >
-        Send message
+        Continue on WhatsApp
       </button>
     </form>
   )
