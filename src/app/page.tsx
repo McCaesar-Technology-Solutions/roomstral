@@ -2,7 +2,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { BrandMark } from '@/components/brand-mark'
 import { ContactDetails } from '@/components/contact-details'
-import { DemoCta } from '@/components/demo-cta'
+import { DemoCta } from '@/components/demo-request'
 import { site } from '@/lib/site'
 
 const stays = [

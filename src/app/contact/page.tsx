@@ -1,7 +1,6 @@
 import type { Metadata } from 'next'
 import { ContactDetails } from '@/components/contact-details'
 import { ContactForm } from '@/components/contact-form'
-import { DemoCta } from '@/components/demo-cta'
 import { site } from '@/lib/site'
 
 export const metadata: Metadata = {
@@ -24,14 +23,6 @@ export default function ContactPage() {
 
         <div className="mt-10">
           <ContactDetails layout="stack" />
-          <div className="pt-8">
-            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-ink-soft/70">
-              Prefer to look first?
-            </p>
-            <div className="mt-3">
-              <DemoCta label="Open the interactive demo" />
-            </div>
-          </div>
         </div>
       </div>
 

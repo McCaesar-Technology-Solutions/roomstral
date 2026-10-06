@@ -43,7 +43,15 @@ export function SiteFooter() {
             © {new Date().getFullYear()} {site.displayName}. Demo data is sample-only, not a live
             hotel.
           </p>
-          <p>{site.endorsement}</p>
+          <p className="flex flex-wrap gap-x-4 gap-y-1">
+            <Link href="/legal/msa" className="hover:text-white">
+              MSA Schedule
+            </Link>
+            <Link href="/legal/privacy" className="hover:text-white">
+              Privacy Policy
+            </Link>
+            <span>{site.endorsement}</span>
+          </p>
         </div>
       </div>
     </footer>

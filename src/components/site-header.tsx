@@ -4,7 +4,7 @@ import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { useEffect, useState } from 'react'
 import { BrandMark } from '@/components/brand-mark'
-import { DemoCta } from '@/components/demo-cta'
+import { DemoCta } from '@/components/demo-request'
 import { nav } from '@/lib/site'
 
 export function SiteHeader() {
@@ -127,7 +127,7 @@ export function SiteHeader() {
                 {item.label}
               </Link>
             ))}
-            <DemoCta className="mt-2 w-full" />
+            <DemoCta className="mt-2 w-full" onOpen={() => setOpen(false)} />
           </nav>
         </div>
       ) : null}

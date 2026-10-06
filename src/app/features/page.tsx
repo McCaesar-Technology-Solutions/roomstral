@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { DemoCta } from '@/components/demo-cta'
+import { DemoCta } from '@/components/demo-request'
 import { site } from '@/lib/site'
 
 export const metadata: Metadata = {
@@ -81,8 +81,7 @@ export default function FeaturesPage() {
           Built around real roles
         </h2>
         <p className="mt-3 max-w-xl text-ink-soft">
-          In the interactive demo you can sign in as any of these personas and walk their screens
-          with sample data.
+          A walkthrough covers these roles with sample data. Ask us for an invite.
         </p>
         <ul className="mt-10 divide-y divide-line rounded-2xl bg-white shadow-[0_16px_40px_rgba(7,87,91,0.12)]">
           {roles.map((r) => (
@@ -96,7 +95,7 @@ export default function FeaturesPage() {
           ))}
         </ul>
         <div className="mt-10">
-          <DemoCta label="Try it as any role" />
+          <DemoCta label="Request a demo" />
         </div>
       </section>
     </div>

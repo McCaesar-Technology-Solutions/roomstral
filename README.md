@@ -19,7 +19,8 @@ Marketing site for **Roomtral** — hotel and apartment management software.
 - `/` — Landing
 - `/features` — What the product does
 - `/contact` — Get in touch
-- `/demo`, `/try`, `/try-demo` — Redirect to the interactive demo
+- `/demo`, `/try`, `/try-demo` — Open the demo request form. The product demo is invite-only.
+- `/legal/msa`, `/legal/privacy` — MSA Schedule and Privacy Policy
 
 ## Local
 
@@ -32,5 +33,4 @@ npm run dev
 
 | Variable | Purpose |
 |----------|---------|
-| `NEXT_PUBLIC_DEMO_URL` | Base URL of the demo PMS (role picker). Default `https://roomstral-demo.vercel.app` |
 | `NEXT_PUBLIC_CONTACT_EMAIL` | Contact form / mailto target |

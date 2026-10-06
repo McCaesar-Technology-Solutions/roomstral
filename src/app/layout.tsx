@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { Plus_Jakarta_Sans } from 'next/font/google'
+import { DemoRequestProvider } from '@/components/demo-request'
 import { SiteFooter } from '@/components/site-footer'
 import { SiteHeader } from '@/components/site-header'
 import { site } from '@/lib/site'
@@ -38,6 +39,7 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
   return (
     <html lang="en" className={`${plusJakarta.variable} h-full antialiased`}>
       <body className="flex min-h-full flex-col bg-paper font-sans text-ink">
+        <DemoRequestProvider>
         <a
           href="#main"
           className="skip-link focus-ring inline-flex min-h-11 items-center rounded-2xl bg-brand px-4 text-sm font-semibold text-white"
@@ -49,6 +51,7 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
           {children}
         </main>
         <SiteFooter />
+        </DemoRequestProvider>
       </body>
     </html>
   )
