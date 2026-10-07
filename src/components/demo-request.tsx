@@ -101,9 +101,9 @@ function DemoRequestDialog({ open, onClose }: { open: boolean; onClose: () => vo
     const email = String(data.get('email') || '').trim()
     const phone = String(data.get('phone') || '').trim()
     const message = String(data.get('message') || '').trim()
-    const subject = encodeURIComponent(`Roomtral demo request from ${name}`)
-    const body = encodeURIComponent(
+    const text = encodeURIComponent(
       [
+        'Roomtral demo request',
         `Name: ${name}`,
         `Company: ${company}`,
         `Business email: ${email}`,
@@ -113,7 +113,7 @@ function DemoRequestDialog({ open, onClose }: { open: boolean; onClose: () => vo
         message || '(No message)',
       ].join('\n'),
     )
-    window.location.href = `mailto:${site.contactEmail}?subject=${subject}&body=${body}`
+    window.open(`https://wa.me/${site.whatsapp}?text=${text}`, '_blank', 'noopener,noreferrer')
     setSent(true)
   }
 
@@ -154,9 +154,14 @@ function DemoRequestDialog({ open, onClose }: { open: boolean; onClose: () => vo
 
         {sent ? (
           <p className="mt-6 rounded-2xl bg-brand-mist px-4 py-4 text-sm leading-relaxed text-brand-deep">
-            Your email app should open with this request. If it does not, write to{' '}
-            <a className="font-semibold underline" href={`mailto:${site.contactEmail}`}>
-              {site.contactEmail}
+            WhatsApp should open with this request ready to send. If it does not,{' '}
+            <a
+              className="font-semibold underline"
+              href={`https://wa.me/${site.whatsapp}`}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              message us on WhatsApp
             </a>
             .
           </p>
@@ -196,7 +201,7 @@ function DemoRequestDialog({ open, onClose }: { open: boolean; onClose: () => vo
               type="submit"
               className="focus-ring mt-1 inline-flex min-h-11 w-full cursor-pointer items-center justify-center rounded-2xl bg-brand px-5 py-3 text-sm font-semibold !text-white shadow-[0_10px_28px_rgba(7,87,91,0.22)] transition hover:bg-brand-deep"
             >
-              Submit
+              Continue on WhatsApp
             </button>
           </form>
         )}
